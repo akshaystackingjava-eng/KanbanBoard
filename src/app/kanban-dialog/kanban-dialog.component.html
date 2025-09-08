@@ -1,0 +1,21 @@
+<div class="main-dialog">
+  <h2 mat-dialog-title>{{ data.mode === 'add' ? 'Add Ticket' : 'Edit Ticket' }}</h2>
+  <div mat-dialog-content>
+    <mat-form-field appearance="fill" style="width:100%;margin-bottom:12px;">
+      <mat-label>Title</mat-label>
+      <input matInput [(ngModel)]="form.title" />
+    </mat-form-field>
+    <mat-form-field appearance="fill" style="width:100%;margin-bottom:12px;">
+      <mat-label>Description</mat-label>
+      <textarea matInput [(ngModel)]="form.description"></textarea>
+    </mat-form-field>
+    <mat-form-field appearance="fill" style="width:100%;margin-bottom:12px;">
+      <mat-label>Assignee</mat-label>
+      <input matInput [(ngModel)]="form.assignee" />
+    </mat-form-field>
+  </div>
+  <div mat-dialog-actions align="end">
+    <button mat-button (click)="onCancel()">Cancel</button>
+    <button mat-raised-button color="primary" (click)="onSave()">Save</button>
+  </div>
+</div>

@@ -1,0 +1,98 @@
+.main {
+    background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+}
+
+.board-container {
+    display: flex;
+    gap: 32px;
+    padding: 32px;
+    min-height: 100vh;
+}
+
+.board-column {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    padding: 24px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.board-column h2 {
+    margin-bottom: 16px;
+    font-size: 1.4rem;
+    color: #6366f1;
+    font-weight: 600;
+}
+
+.ticket-list {
+    min-height: 120px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ticket-card {
+    background: linear-gradient(90deg, #f9fafb 0%, #e0e7ff 100%);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: box-shadow 0.2s;
+    
+    h3 {
+        cursor: move;
+    }
+}
+
+.ticket-card:hover {
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.18);
+}
+
+.ticket-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+    color: #2563eb;
+}
+
+button {
+    background: #6366f1;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin: 4px 0;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+@media (max-width: 900px) {
+    .board-container {
+        flex-direction: column;
+        gap: 24px;
+        padding: 16px;
+    }
+
+    .board-column {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
+.add-btn {
+    position: relative;
+    left: 35px;
+    top: 20px;
+}

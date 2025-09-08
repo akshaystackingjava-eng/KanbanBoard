@@ -1,0 +1,17 @@
+<div class="main">
+    <button class="add-btn" (click)="addTicket('To Do')">Add Ticket</button>
+    <div class="board-container">
+        <div class="board-column" *ngFor="let status of statuses; let i = index">
+            <h2>{{ status }}</h2>
+            <div cdkDropList [cdkDropListData]="ticketsByStatus[status]" class="ticket-list"
+                (cdkDropListDropped)="drop($event, status)" [cdkDropListConnectedTo]="connectedDropLists"
+                [id]="status + '-list'">
+                <div class="ticket-card" *ngFor="let ticket of ticketsByStatus[status]" cdkDrag>
+                    <h3>{{ ticket.title }}</h3>
+                    <button (click)="editTicket(ticket)">Edit</button>
+                    <button (click)="deleteTicket(ticket)">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

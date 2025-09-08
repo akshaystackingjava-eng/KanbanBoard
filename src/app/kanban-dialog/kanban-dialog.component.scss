@@ -1,0 +1,76 @@
+.mat-dialog-container {
+  border-radius: 20px !important;
+  box-shadow: 0 12px 40px rgba(99,102,241,0.22) !important;
+  background: linear-gradient(135deg, #f0fdfa 0%, #e0e7ff 100%) !important;
+  padding: 48px 36px !important;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  max-width: 420px;
+}
+
+h2[mat-dialog-title] {
+  font-size: 1.7rem;
+  color: #4f46e5;
+  font-weight: 800;
+  margin-bottom: 28px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.mat-form-field {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.mat-form-field-appearance-fill .mat-form-field-flex {
+  background: #f3f4f6;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.10);
+}
+
+.mat-input-element {
+  font-size: 1.15rem;
+  color: #2563eb;
+  padding: 10px 0;
+}
+
+.mat-dialog-actions {
+  margin-top: 36px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+button[mat-button], button[mat-raised-button] {
+  background: linear-gradient(90deg, #6366f1 0%, #4f46e5 100%);
+  color: #fff;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 1.08rem;
+  margin-left: 8px;
+  box-shadow: 0 2px 12px rgba(99,102,241,0.12);
+  transition: background 0.2s, box-shadow 0.2s;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  border: none;
+}
+
+button[mat-button]:hover, button[mat-raised-button]:hover {
+  background: linear-gradient(90deg, #2563eb 0%, #6366f1 100%);
+  box-shadow: 0 4px 16px rgba(99,102,241,0.18);
+}
+
+.mat-form-field-label {
+  color: #6366f1 !important;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.mat-form-field-appearance-fill .mat-form-field-underline {
+  background-color: #6366f1 !important;
+}
+
+.main-dialog {
+    padding: 20px;
+}
